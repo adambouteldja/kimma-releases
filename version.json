@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.04",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/adambouteldja/kimma-releases/releases/download/v1.3.04/kimma-v1.3.04.apk",
-  "sha256": "af2dcba6b0f6ebe8336c4f186d16939c1ebcd61c1fc9069e2df3dc1c03904029",
+  "versionName": "1.3.05",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/adambouteldja/kimma-releases/releases/download/v1.3.05/kimma-v1.3.05.apk",
+  "sha256": "0c2358e07ed76d0a0e55bfcd2786fac71b36ac5707e75e3dac913efe9ce57bda",
   "changelogAr": "• تحديث شامل للواجهة بهوية قمّة الداكنة (#0A0A0A) والأحمر القرمزي مع قواعد Apple Design\n• رفع بطاقة قمّة اليوم للأعلى ودمج المؤشرات في شريط واحد أنيق\n• إزالة الساعات الفارغة من المواعيد وملء فراغات الإحصائيات والمجموعات\n• ضبط ارتفاع الملاحظات السريعة وإصلاح زر اعتماد المظهر وإصلاحات الأداء والأمان",
   "changelogEn": "• Full UI overhaul with Obsidian (#0A0A0A) + Crimson Red identity following Apple Design principles\n• Elevated Today's Peak hero card & merged metrics strip on Home\n• Populated-only Appointments timeline and filled Insights & Groups layouts\n• Content-fitting Quick Notes sheet, explicit red Apply CTA, plus performance & security fixes",
   "mandatory": false,
